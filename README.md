@@ -262,6 +262,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Getting started](https://aiven.io/docs/tools/mcp-server)
 - [API reference](https://api.aiven.io/doc/)
 - [Pricing](https://aiven.io/pricing)
+- [Sign up](https://console.aiven.io/signup?campaign=mcp)
 - [Support](https://support.aiven.io/auth/v3/signin?brand_id=20045000763537&locale=en-us&return_to=https%3A%2F%2Fsupport.aiven.io%2Fhc%2Fen-us&role=end_user)
 - [Changelog](https://aiven.io/changelog)
 - [Blog](https://aiven.io/blog)
