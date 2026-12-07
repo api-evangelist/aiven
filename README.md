@@ -72,7 +72,7 @@ Aiven is a managed open-source data infrastructure platform that enables develop
 
 Everything profiled for Aiven is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/aiven/](https://apis.io/providers/aiven/)** — or go straight to one of the APIs or properties below.
 
-### APIs (34)
+### APIs (39)
 
 - [Aiven Account API](https://apis.io/apis/aiven/aiven-account-api/) — The Account API from Aiven — 23 operation(s) for account.
 - [Aiven Application_Users API](https://apis.io/apis/aiven/aiven-application-users-api/) — The Application_Users API from Aiven — 4 operation(s) for application_users.
@@ -108,6 +108,11 @@ Everything profiled for Aiven is published on APIs.io rather than in this reposi
 - [Aiven Ticket_[deprecated] API](https://apis.io/apis/aiven/aiven-ticket-deprecated-api/) — The Ticket_[deprecated] API from Aiven — 3 operation(s) for ticket_[deprecated].
 - [Aiven Upgrade_pipeline API](https://apis.io/apis/aiven/aiven-upgrade-pipeline-api/) — The Upgrade_pipeline API from Aiven — 3 operation(s) for upgrade_pipeline.
 - [Aiven Users API](https://apis.io/apis/aiven/aiven-users-api/) — The Users API from Aiven — 31 operation(s) for users.
+- [Aiven AI Gateway API](https://apis.io/apis/aiven/aiven-aigateway-api/) — The AIGateway API from Aiven — 4 operation(s) for aigateway.
+- [Aiven Kafka Connect Custom Plugins API](https://apis.io/apis/aiven/aiven-kafka-connect-custom-plugins-api/) — The Kafka_Connect_Custom_Plugins API from Aiven — 12 operation(s) for kafka_connect_custom_plugins.
+- [Aiven O Auth2 API](https://apis.io/apis/aiven/aiven-oauth2-api/) — The OAuth2 API from Aiven — 1 operation(s) for oauth2.
+- [Aiven Service: Application API](https://apis.io/apis/aiven/aiven-service-application-api/) — The Service:_Application API from Aiven — 1 operation(s) for service:_application.
+- [Aiven Service: Managed Agents API](https://apis.io/apis/aiven/aiven-service-managed-agents-api/) — The Service:_Managed_Agents API from Aiven — 8 operation(s) for service:_managed_agents.
 
 ### Published properties
 
@@ -125,18 +130,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Aiven Agentic Access](https://apis.io/agentic-access/aiven/aiven-agentic-access/)
 
-#### JSON Schema (8)
+#### JSON Schema (157)
 
 The data models the API reads and writes.
 
 - [AccountAuthenticationMethodCreateRequestBody](https://apis.io/schemas/aiven/aiven-account-auth/)
+- [AIGatewayKeyCreateResponse](https://apis.io/schemas/aiven/aiven-aigateway-key-create-response/)
+- [AIGatewayKeyGetResponse](https://apis.io/schemas/aiven/aiven-aigateway-key-get-response/)
+- [AIGatewayKeyListResponse](https://apis.io/schemas/aiven/aiven-aigateway-key-list-response/)
+- [AIGatewayKeyUpdateResponse](https://apis.io/schemas/aiven/aiven-aigateway-key-update-response/)
+- [AIGatewayModelListResponse](https://apis.io/schemas/aiven/aiven-aigateway-model-list-response/)
+- [AIGatewayUsageGetResponse](https://apis.io/schemas/aiven/aiven-aigateway-usage-get-response/)
+- [ApplicationUserAccessTokenCreateRequestBody](https://apis.io/schemas/aiven/aiven-application-user-access-token-create-request-body/)
+- [ApplicationUserAccessTokensListResponse](https://apis.io/schemas/aiven/aiven-application-user-access-tokens-list-response/)
+- [ApplicationUserCreateResponse](https://apis.io/schemas/aiven/aiven-application-user-create-response/)
+- [ApplicationUserGetResponse](https://apis.io/schemas/aiven/aiven-application-user-get-response/)
+- [ApplicationUserUpdateResponse](https://apis.io/schemas/aiven/aiven-application-user-update-response/)
+- [ApplicationUsersListResponse](https://apis.io/schemas/aiven/aiven-application-users-list-response/)
+- [BankTransferGetResponse](https://apis.io/schemas/aiven/aiven-bank-transfer-get-response/)
+- [BankTransferListResponse](https://apis.io/schemas/aiven/aiven-bank-transfer-list-response/)
 - [BillingGroupCreateRequestBody](https://apis.io/schemas/aiven/aiven-billing-group/)
-- [OrganizationAddressCreateRequestBody](https://apis.io/schemas/aiven/aiven-organization-create/)
-- [ProjectCreateRequestBody](https://apis.io/schemas/aiven/aiven-project-create/)
-- [ServiceCreateRequestBody](https://apis.io/schemas/aiven/aiven-service-create/)
-- [ServiceListResponse](https://apis.io/schemas/aiven/aiven-service-list/)
-- [UserInfoResponse](https://apis.io/schemas/aiven/aiven-user-info/)
-- [OrganizationVpcCreateRequestBody](https://apis.io/schemas/aiven/aiven-vpc-create/)
+- [CMKAccessCheckTriggerResponse](https://apis.io/schemas/aiven/aiven-cmkaccess-check-trigger-response/)
+- [CMKAccessorsListResponse](https://apis.io/schemas/aiven/aiven-cmkaccessors-list-response/)
+- [CMKCreateResponse](https://apis.io/schemas/aiven/aiven-cmkcreate-response/)
+- [CMKDeleteResponse](https://apis.io/schemas/aiven/aiven-cmkdelete-response/)
+- [CMKListResponse](https://apis.io/schemas/aiven/aiven-cmklist-response/)
+- [CMKUpdateResponse](https://apis.io/schemas/aiven/aiven-cmkupdate-response/)
+- [CreditCardCreateResponse](https://apis.io/schemas/aiven/aiven-credit-card-create-response/)
+- [CreditCardDeleteResponse](https://apis.io/schemas/aiven/aiven-credit-card-delete-response/)
+- [CreditCardGetResponse](https://apis.io/schemas/aiven/aiven-credit-card-get-response/)
+- …and 132 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -190,11 +213,12 @@ Postman and Open Collection request collections.
 - [Aiven API Documentation Account Service:_Kafka API](https://apis.io/collections/aiven/open-aiven-service-kafka-api/)
 - …and 9 more published on APIs.io
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Aiven — jsonschema rules](https://apis.io/rules/aiven/aiven-jsonschema-spectral-rules/)
+- [Aiven API Rules](https://apis.io/rules/aiven/aiven-rules/)
 
 #### Security (3)
 
@@ -235,8 +259,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://aiven.io)
 - [Documentation](https://aiven.io/docs)
+- [Getting started](https://aiven.io/docs/tools/mcp-server)
+- [API reference](https://api.aiven.io/doc/)
 - [Pricing](https://aiven.io/pricing)
+- [Support](https://support.aiven.io/auth/v3/signin?brand_id=20045000763537&locale=en-us&return_to=https%3A%2F%2Fsupport.aiven.io%2Fhc%2Fen-us&role=end_user)
+- [Changelog](https://aiven.io/changelog)
 - [Blog](https://aiven.io/blog)
+- [Security](https://aiven.io/blog/category/security)
+- [Terms of service](https://aiven.io/terms)
+- [Privacy policy](https://aiven.io/privacy)
 - [Status](https://status.aiven.io)
 
 ## API Evangelist rating
